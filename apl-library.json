@@ -1,0 +1,20 @@
+{
+  "name": "tamilocrx",
+  "package": "tamilocrx",
+  "version": "1.0.0",
+  "title": "مكتبة tamilocrx للغة APL",
+  "description": "مكتبة tamilocrx للغة APL. كلمات عربية للغة APL تلف حزمة tamilocrx.",
+  "entry": "tamilocrx_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tamilocrx"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tamilocrx"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tamilocrx"
+}
